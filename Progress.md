@@ -1,0 +1,2 @@
+Currently right now I am working on the first map, _(which wont be the first in story order, but the first map I made for this mod.)_ 
+I will add screenshots when I can, and will try and instantly upload them here.
